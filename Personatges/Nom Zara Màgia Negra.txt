@@ -1,2 +1,7 @@
 Nom: Zara
 Màgia: Negra
+
+Nom: Zara
+Màgia: Negra
+
+
